@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/train_tracker/static/css/main.47761a72.css",
+    "main.js": "/train_tracker/static/js/main.01e4aa2e.js",
+    "index.html": "/train_tracker/index.html",
+    "main.47761a72.css.map": "/train_tracker/static/css/main.47761a72.css.map",
+    "main.01e4aa2e.js.map": "/train_tracker/static/js/main.01e4aa2e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.47761a72.css",
+    "static/js/main.01e4aa2e.js"
+  ]
+}
